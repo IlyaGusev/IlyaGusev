@@ -70,8 +70,7 @@
 ### Python
 
 - Always use uv.
-- When you sync uv, always sync with extras.
-- Export and sync every time you need to change dependencies. Otherwise, do not add export strings and syncs.
+- Run `uv sync --all-extras` when you change dependencies. Do not add it to other commands.
 
 ### Node
 
